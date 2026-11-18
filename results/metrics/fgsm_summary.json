@@ -1,0 +1,62 @@
+[
+    {
+        "epsilon": 0.0,
+        "test_samples": 1000,
+        "clean_subset_accuracy": 0.691,
+        "adversarial_accuracy": 0.691,
+        "accuracy_drop_percentage_points": 0.0,
+        "initially_correct": 691,
+        "successful_attacks": 0,
+        "attack_success_rate": 0.0,
+        "max_pixel_change": 0.0,
+        "generation_and_evaluation_seconds": 1.213406599999871
+    },
+    {
+        "epsilon": 0.01,
+        "test_samples": 1000,
+        "clean_subset_accuracy": 0.691,
+        "adversarial_accuracy": 0.285,
+        "accuracy_drop_percentage_points": 40.599999999999994,
+        "initially_correct": 691,
+        "successful_attacks": 406,
+        "attack_success_rate": 0.5875542691751086,
+        "max_pixel_change": 0.010000020265579224,
+        "generation_and_evaluation_seconds": 18.541433200007305
+    },
+    {
+        "epsilon": 0.03,
+        "test_samples": 1000,
+        "clean_subset_accuracy": 0.691,
+        "adversarial_accuracy": 0.033,
+        "accuracy_drop_percentage_points": 65.8,
+        "initially_correct": 691,
+        "successful_attacks": 658,
+        "attack_success_rate": 0.9522431259044862,
+        "max_pixel_change": 0.030000001192092896,
+        "generation_and_evaluation_seconds": 16.93409549999342
+    },
+    {
+        "epsilon": 0.05,
+        "test_samples": 1000,
+        "clean_subset_accuracy": 0.691,
+        "adversarial_accuracy": 0.007,
+        "accuracy_drop_percentage_points": 68.39999999999999,
+        "initially_correct": 691,
+        "successful_attacks": 684,
+        "attack_success_rate": 0.9898697539797395,
+        "max_pixel_change": 0.050000011920928955,
+        "generation_and_evaluation_seconds": 16.193660100005218
+    },
+    {
+        "epsilon": 0.1,
+        "test_samples": 1000,
+        "clean_subset_accuracy": 0.691,
+        "adversarial_accuracy": 0.002,
+        "accuracy_drop_percentage_points": 68.89999999999999,
+        "initially_correct": 691,
+        "successful_attacks": 689,
+        "attack_success_rate": 0.9971056439942113,
+        "max_pixel_change": 0.10000002384185791,
+        "generation_and_evaluation_seconds": 16.90159890000359
+    }
+]

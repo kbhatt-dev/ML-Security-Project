@@ -1,0 +1,38 @@
+# Python environments
+course_env/
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Downloaded datasets
+/data/raw/
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Large generated attack and prediction arrays
+/results/metrics/*.npz
+/results/part2/metrics/*.npz
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary Word files
+~$*.docx

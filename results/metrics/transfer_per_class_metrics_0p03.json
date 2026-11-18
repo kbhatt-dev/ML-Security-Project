@@ -1,0 +1,102 @@
+[
+    {
+        "class": "airplane",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.63,
+        "transfer_recall": 0.39,
+        "initially_correct": 63,
+        "successful_attacks": 24,
+        "target_attack_success_rate": 0.38095238095238093
+    },
+    {
+        "class": "automobile",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.87,
+        "transfer_recall": 0.51,
+        "initially_correct": 87,
+        "successful_attacks": 36,
+        "target_attack_success_rate": 0.41379310344827586
+    },
+    {
+        "class": "bird",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.52,
+        "transfer_recall": 0.23,
+        "initially_correct": 52,
+        "successful_attacks": 29,
+        "target_attack_success_rate": 0.5576923076923077
+    },
+    {
+        "class": "cat",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.47,
+        "transfer_recall": 0.14,
+        "initially_correct": 47,
+        "successful_attacks": 33,
+        "target_attack_success_rate": 0.7021276595744681
+    },
+    {
+        "class": "deer",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.68,
+        "transfer_recall": 0.33,
+        "initially_correct": 68,
+        "successful_attacks": 35,
+        "target_attack_success_rate": 0.5147058823529411
+    },
+    {
+        "class": "dog",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.54,
+        "transfer_recall": 0.27,
+        "initially_correct": 54,
+        "successful_attacks": 27,
+        "target_attack_success_rate": 0.5
+    },
+    {
+        "class": "frog",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.81,
+        "transfer_recall": 0.52,
+        "initially_correct": 81,
+        "successful_attacks": 29,
+        "target_attack_success_rate": 0.35802469135802467
+    },
+    {
+        "class": "horse",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.77,
+        "transfer_recall": 0.49,
+        "initially_correct": 77,
+        "successful_attacks": 28,
+        "target_attack_success_rate": 0.36363636363636365
+    },
+    {
+        "class": "ship",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.81,
+        "transfer_recall": 0.52,
+        "initially_correct": 81,
+        "successful_attacks": 29,
+        "target_attack_success_rate": 0.35802469135802467
+    },
+    {
+        "class": "truck",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.81,
+        "transfer_recall": 0.51,
+        "initially_correct": 81,
+        "successful_attacks": 30,
+        "target_attack_success_rate": 0.37037037037037035
+    }
+]

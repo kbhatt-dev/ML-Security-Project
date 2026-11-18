@@ -1,0 +1,7 @@
+{
+    "samples": 1000,
+    "surrogate_clean_accuracy": 0.626,
+    "target_clean_accuracy": 0.691,
+    "prediction_agreement": 0.702,
+    "both_correct": 550
+}

@@ -1,0 +1,26 @@
+[
+    {
+        "training_contamination_percentage": 0,
+        "samples": 1000,
+        "clean_subset_accuracy": 0.691,
+        "initially_correct": 691
+    },
+    {
+        "training_contamination_percentage": 5,
+        "samples": 1000,
+        "clean_subset_accuracy": 0.684,
+        "initially_correct": 684
+    },
+    {
+        "training_contamination_percentage": 10,
+        "samples": 1000,
+        "clean_subset_accuracy": 0.662,
+        "initially_correct": 662
+    },
+    {
+        "training_contamination_percentage": 14,
+        "samples": 1000,
+        "clean_subset_accuracy": 0.658,
+        "initially_correct": 658
+    }
+]

@@ -1,0 +1,102 @@
+[
+    {
+        "class": "airplane",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.63,
+        "adversarial_recall": 0.08,
+        "initially_correct": 63,
+        "successful_attacks": 55,
+        "attack_success_rate": 0.873015873015873
+    },
+    {
+        "class": "automobile",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.87,
+        "adversarial_recall": 0.04,
+        "initially_correct": 87,
+        "successful_attacks": 83,
+        "attack_success_rate": 0.9540229885057471
+    },
+    {
+        "class": "bird",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.52,
+        "adversarial_recall": 0.01,
+        "initially_correct": 52,
+        "successful_attacks": 51,
+        "attack_success_rate": 0.9807692307692307
+    },
+    {
+        "class": "cat",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.47,
+        "adversarial_recall": 0.0,
+        "initially_correct": 47,
+        "successful_attacks": 47,
+        "attack_success_rate": 1.0
+    },
+    {
+        "class": "deer",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.68,
+        "adversarial_recall": 0.01,
+        "initially_correct": 68,
+        "successful_attacks": 67,
+        "attack_success_rate": 0.9852941176470589
+    },
+    {
+        "class": "dog",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.54,
+        "adversarial_recall": 0.03,
+        "initially_correct": 54,
+        "successful_attacks": 51,
+        "attack_success_rate": 0.9444444444444444
+    },
+    {
+        "class": "frog",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.81,
+        "adversarial_recall": 0.03,
+        "initially_correct": 81,
+        "successful_attacks": 78,
+        "attack_success_rate": 0.9629629629629629
+    },
+    {
+        "class": "horse",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.77,
+        "adversarial_recall": 0.04,
+        "initially_correct": 77,
+        "successful_attacks": 73,
+        "attack_success_rate": 0.948051948051948
+    },
+    {
+        "class": "ship",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.81,
+        "adversarial_recall": 0.08,
+        "initially_correct": 81,
+        "successful_attacks": 73,
+        "attack_success_rate": 0.9012345679012346
+    },
+    {
+        "class": "truck",
+        "epsilon": 0.03,
+        "samples": 100,
+        "clean_recall": 0.81,
+        "adversarial_recall": 0.01,
+        "initially_correct": 81,
+        "successful_attacks": 80,
+        "attack_success_rate": 0.9876543209876543
+    }
+]

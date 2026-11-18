@@ -1,0 +1,22 @@
+[
+    {
+        "poison_percentage": 0,
+        "validation_samples": 8400,
+        "clean_validation_accuracy": 0.7197619047619047
+    },
+    {
+        "poison_percentage": 5,
+        "validation_samples": 8400,
+        "clean_validation_accuracy": 0.7170238095238095
+    },
+    {
+        "poison_percentage": 10,
+        "validation_samples": 8400,
+        "clean_validation_accuracy": 0.6897619047619048
+    },
+    {
+        "poison_percentage": 14,
+        "validation_samples": 8400,
+        "clean_validation_accuracy": 0.6915476190476191
+    }
+]

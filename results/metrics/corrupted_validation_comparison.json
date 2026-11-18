@@ -1,0 +1,34 @@
+[
+    {
+        "training_contamination_percentage": 0,
+        "validation_label_contamination_percentage": 14,
+        "flipped_validation_labels": 1176,
+        "true_label_accuracy": 0.7197619047619047,
+        "corrupted_label_agreement": 0.6235714285714286,
+        "flipped_subset_wrong_label_agreement": 0.023809523809523808
+    },
+    {
+        "training_contamination_percentage": 5,
+        "validation_label_contamination_percentage": 14,
+        "flipped_validation_labels": 1176,
+        "true_label_accuracy": 0.7170238095238095,
+        "corrupted_label_agreement": 0.6195238095238095,
+        "flipped_subset_wrong_label_agreement": 0.0195578231292517
+    },
+    {
+        "training_contamination_percentage": 10,
+        "validation_label_contamination_percentage": 14,
+        "flipped_validation_labels": 1176,
+        "true_label_accuracy": 0.6897619047619048,
+        "corrupted_label_agreement": 0.596547619047619,
+        "flipped_subset_wrong_label_agreement": 0.02806122448979592
+    },
+    {
+        "training_contamination_percentage": 14,
+        "validation_label_contamination_percentage": 14,
+        "flipped_validation_labels": 1176,
+        "true_label_accuracy": 0.6915476190476191,
+        "corrupted_label_agreement": 0.5998809523809524,
+        "flipped_subset_wrong_label_agreement": 0.030612244897959183
+    }
+]

@@ -1,0 +1,202 @@
+[
+    {
+        "training_contamination_percentage": 0,
+        "epsilon": 0.0,
+        "clean_subset_accuracy": 0.691,
+        "adversarial_accuracy": 0.691,
+        "accuracy_drop_percentage_points": 0.0,
+        "initially_correct": 691,
+        "successful_attacks": 0,
+        "attack_success_rate": 0.0
+    },
+    {
+        "training_contamination_percentage": 5,
+        "epsilon": 0.0,
+        "clean_subset_accuracy": 0.684,
+        "adversarial_accuracy": 0.684,
+        "accuracy_drop_percentage_points": 0.0,
+        "initially_correct": 684,
+        "successful_attacks": 0,
+        "attack_success_rate": 0.0
+    },
+    {
+        "training_contamination_percentage": 10,
+        "epsilon": 0.0,
+        "clean_subset_accuracy": 0.662,
+        "adversarial_accuracy": 0.662,
+        "accuracy_drop_percentage_points": 0.0,
+        "initially_correct": 662,
+        "successful_attacks": 0,
+        "attack_success_rate": 0.0
+    },
+    {
+        "training_contamination_percentage": 14,
+        "epsilon": 0.0,
+        "clean_subset_accuracy": 0.658,
+        "adversarial_accuracy": 0.658,
+        "accuracy_drop_percentage_points": 0.0,
+        "initially_correct": 658,
+        "successful_attacks": 0,
+        "attack_success_rate": 0.0
+    },
+    {
+        "training_contamination_percentage": 0,
+        "epsilon": 0.01,
+        "clean_subset_accuracy": 0.691,
+        "adversarial_accuracy": 0.583,
+        "accuracy_drop_percentage_points": 10.799999999999999,
+        "initially_correct": 691,
+        "successful_attacks": 108,
+        "attack_success_rate": 0.15629522431259044
+    },
+    {
+        "training_contamination_percentage": 5,
+        "epsilon": 0.01,
+        "clean_subset_accuracy": 0.684,
+        "adversarial_accuracy": 0.599,
+        "accuracy_drop_percentage_points": 8.500000000000007,
+        "initially_correct": 684,
+        "successful_attacks": 85,
+        "attack_success_rate": 0.12426900584795321
+    },
+    {
+        "training_contamination_percentage": 10,
+        "epsilon": 0.01,
+        "clean_subset_accuracy": 0.662,
+        "adversarial_accuracy": 0.571,
+        "accuracy_drop_percentage_points": 9.100000000000009,
+        "initially_correct": 662,
+        "successful_attacks": 91,
+        "attack_success_rate": 0.13746223564954682
+    },
+    {
+        "training_contamination_percentage": 14,
+        "epsilon": 0.01,
+        "clean_subset_accuracy": 0.658,
+        "adversarial_accuracy": 0.58,
+        "accuracy_drop_percentage_points": 7.800000000000007,
+        "initially_correct": 658,
+        "successful_attacks": 78,
+        "attack_success_rate": 0.11854103343465046
+    },
+    {
+        "training_contamination_percentage": 0,
+        "epsilon": 0.03,
+        "clean_subset_accuracy": 0.691,
+        "adversarial_accuracy": 0.391,
+        "accuracy_drop_percentage_points": 29.999999999999993,
+        "initially_correct": 691,
+        "successful_attacks": 300,
+        "attack_success_rate": 0.4341534008683068
+    },
+    {
+        "training_contamination_percentage": 5,
+        "epsilon": 0.03,
+        "clean_subset_accuracy": 0.684,
+        "adversarial_accuracy": 0.4,
+        "accuracy_drop_percentage_points": 28.400000000000002,
+        "initially_correct": 684,
+        "successful_attacks": 285,
+        "attack_success_rate": 0.4166666666666667
+    },
+    {
+        "training_contamination_percentage": 10,
+        "epsilon": 0.03,
+        "clean_subset_accuracy": 0.662,
+        "adversarial_accuracy": 0.397,
+        "accuracy_drop_percentage_points": 26.5,
+        "initially_correct": 662,
+        "successful_attacks": 265,
+        "attack_success_rate": 0.4003021148036254
+    },
+    {
+        "training_contamination_percentage": 14,
+        "epsilon": 0.03,
+        "clean_subset_accuracy": 0.658,
+        "adversarial_accuracy": 0.401,
+        "accuracy_drop_percentage_points": 25.7,
+        "initially_correct": 658,
+        "successful_attacks": 258,
+        "attack_success_rate": 0.39209726443769
+    },
+    {
+        "training_contamination_percentage": 0,
+        "epsilon": 0.05,
+        "clean_subset_accuracy": 0.691,
+        "adversarial_accuracy": 0.218,
+        "accuracy_drop_percentage_points": 47.3,
+        "initially_correct": 691,
+        "successful_attacks": 474,
+        "attack_success_rate": 0.6859623733719248
+    },
+    {
+        "training_contamination_percentage": 5,
+        "epsilon": 0.05,
+        "clean_subset_accuracy": 0.684,
+        "adversarial_accuracy": 0.256,
+        "accuracy_drop_percentage_points": 42.800000000000004,
+        "initially_correct": 684,
+        "successful_attacks": 430,
+        "attack_success_rate": 0.6286549707602339
+    },
+    {
+        "training_contamination_percentage": 10,
+        "epsilon": 0.05,
+        "clean_subset_accuracy": 0.662,
+        "adversarial_accuracy": 0.254,
+        "accuracy_drop_percentage_points": 40.800000000000004,
+        "initially_correct": 662,
+        "successful_attacks": 408,
+        "attack_success_rate": 0.6163141993957704
+    },
+    {
+        "training_contamination_percentage": 14,
+        "epsilon": 0.05,
+        "clean_subset_accuracy": 0.658,
+        "adversarial_accuracy": 0.26,
+        "accuracy_drop_percentage_points": 39.800000000000004,
+        "initially_correct": 658,
+        "successful_attacks": 400,
+        "attack_success_rate": 0.60790273556231
+    },
+    {
+        "training_contamination_percentage": 0,
+        "epsilon": 0.1,
+        "clean_subset_accuracy": 0.691,
+        "adversarial_accuracy": 0.074,
+        "accuracy_drop_percentage_points": 61.7,
+        "initially_correct": 691,
+        "successful_attacks": 617,
+        "attack_success_rate": 0.8929088277858177
+    },
+    {
+        "training_contamination_percentage": 5,
+        "epsilon": 0.1,
+        "clean_subset_accuracy": 0.684,
+        "adversarial_accuracy": 0.087,
+        "accuracy_drop_percentage_points": 59.70000000000001,
+        "initially_correct": 684,
+        "successful_attacks": 599,
+        "attack_success_rate": 0.8757309941520468
+    },
+    {
+        "training_contamination_percentage": 10,
+        "epsilon": 0.1,
+        "clean_subset_accuracy": 0.662,
+        "adversarial_accuracy": 0.101,
+        "accuracy_drop_percentage_points": 56.10000000000001,
+        "initially_correct": 662,
+        "successful_attacks": 561,
+        "attack_success_rate": 0.8474320241691843
+    },
+    {
+        "training_contamination_percentage": 14,
+        "epsilon": 0.1,
+        "clean_subset_accuracy": 0.658,
+        "adversarial_accuracy": 0.096,
+        "accuracy_drop_percentage_points": 56.2,
+        "initially_correct": 658,
+        "successful_attacks": 563,
+        "attack_success_rate": 0.8556231003039514
+    }
+]

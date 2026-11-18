@@ -1,0 +1,8 @@
+{
+    "epsilon": 0.03,
+    "samples": 1000,
+    "clean_mean_true_class_score": 0.61822509765625,
+    "fgsm_mean_true_class_score": 0.050690408796072006,
+    "clean_mean_max_score": 0.7471336722373962,
+    "fgsm_mean_max_score": 0.7864730358123779
+}

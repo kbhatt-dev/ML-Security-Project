@@ -1,0 +1,26 @@
+[
+    {
+        "contamination_percentage": 0,
+        "flipped_training_labels": 0,
+        "clean_test_accuracy": 0.7181666666666666,
+        "clean_validation_accuracy": 0.7197619047619047
+    },
+    {
+        "contamination_percentage": 5,
+        "flipped_training_labels": 1680,
+        "clean_test_accuracy": 0.7126111111111111,
+        "clean_validation_accuracy": 0.7170238095238095
+    },
+    {
+        "contamination_percentage": 10,
+        "flipped_training_labels": 3360,
+        "clean_test_accuracy": 0.6962222222222222,
+        "clean_validation_accuracy": 0.6897619047619048
+    },
+    {
+        "contamination_percentage": 14,
+        "flipped_training_labels": 4704,
+        "clean_test_accuracy": 0.6876111111111111,
+        "clean_validation_accuracy": 0.6915476190476191
+    }
+]
